@@ -1,0 +1,335 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\CODE\\BYORDEROFLIFE\\.NET\\EXE201\\PeekmedWebApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{10498522-ACD3-4C39-89ED-921BAAA2081E}|PeekmedWebApi\\PeekmedWebApi.csproj|c:\\code\\byorderoflife\\.net\\exe201\\peekmedwebapi\\peekmedwebapi\\controllers\\appointmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10498522-ACD3-4C39-89ED-921BAAA2081E}|PeekmedWebApi\\PeekmedWebApi.csproj|solutionrelative:peekmedwebapi\\controllers\\appointmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10498522-ACD3-4C39-89ED-921BAAA2081E}|PeekmedWebApi\\PeekmedWebApi.csproj|c:\\code\\byorderoflife\\.net\\exe201\\peekmedwebapi\\peekmedwebapi\\controllers\\notificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10498522-ACD3-4C39-89ED-921BAAA2081E}|PeekmedWebApi\\PeekmedWebApi.csproj|solutionrelative:peekmedwebapi\\controllers\\notificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10498522-ACD3-4C39-89ED-921BAAA2081E}|PeekmedWebApi\\PeekmedWebApi.csproj|c:\\code\\byorderoflife\\.net\\exe201\\peekmedwebapi\\peekmedwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10498522-ACD3-4C39-89ED-921BAAA2081E}|PeekmedWebApi\\PeekmedWebApi.csproj|solutionrelative:peekmedwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10498522-ACD3-4C39-89ED-921BAAA2081E}|PeekmedWebApi\\PeekmedWebApi.csproj|c:\\code\\byorderoflife\\.net\\exe201\\peekmedwebapi\\peekmedwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{10498522-ACD3-4C39-89ED-921BAAA2081E}|PeekmedWebApi\\PeekmedWebApi.csproj|solutionrelative:peekmedwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10498522-ACD3-4C39-89ED-921BAAA2081E}|PeekmedWebApi\\PeekmedWebApi.csproj|c:\\code\\byorderoflife\\.net\\exe201\\peekmedwebapi\\peekmedwebapi\\controllers\\doctorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10498522-ACD3-4C39-89ED-921BAAA2081E}|PeekmedWebApi\\PeekmedWebApi.csproj|solutionrelative:peekmedwebapi\\controllers\\doctorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10498522-ACD3-4C39-89ED-921BAAA2081E}|PeekmedWebApi\\PeekmedWebApi.csproj|c:\\code\\byorderoflife\\.net\\exe201\\peekmedwebapi\\peekmedwebapi\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10498522-ACD3-4C39-89ED-921BAAA2081E}|PeekmedWebApi\\PeekmedWebApi.csproj|solutionrelative:peekmedwebapi\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10498522-ACD3-4C39-89ED-921BAAA2081E}|PeekmedWebApi\\PeekmedWebApi.csproj|c:\\code\\byorderoflife\\.net\\exe201\\peekmedwebapi\\peekmedwebapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10498522-ACD3-4C39-89ED-921BAAA2081E}|PeekmedWebApi\\PeekmedWebApi.csproj|solutionrelative:peekmedwebapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10498522-ACD3-4C39-89ED-921BAAA2081E}|PeekmedWebApi\\PeekmedWebApi.csproj|c:\\code\\byorderoflife\\.net\\exe201\\peekmedwebapi\\peekmedwebapi\\controllers\\queuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10498522-ACD3-4C39-89ED-921BAAA2081E}|PeekmedWebApi\\PeekmedWebApi.csproj|solutionrelative:peekmedwebapi\\controllers\\queuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10498522-ACD3-4C39-89ED-921BAAA2081E}|PeekmedWebApi\\PeekmedWebApi.csproj|c:\\code\\byorderoflife\\.net\\exe201\\peekmedwebapi\\peekmedwebapi\\controllers\\hospitalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10498522-ACD3-4C39-89ED-921BAAA2081E}|PeekmedWebApi\\PeekmedWebApi.csproj|solutionrelative:peekmedwebapi\\controllers\\hospitalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 39,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:22:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:8:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:10:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:21:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:23:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:22:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:20:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:16:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:15:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:18:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:15:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:9:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:17:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:18:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NotificationsController.cs",
+              "DocumentMoniker": "C:\\CODE\\BYORDEROFLIFE\\.NET\\EXE201\\PeekmedWebApi\\PeekmedWebApi\\Controllers\\NotificationsController.cs",
+              "RelativeDocumentMoniker": "PeekmedWebApi\\Controllers\\NotificationsController.cs",
+              "ToolTip": "C:\\CODE\\BYORDEROFLIFE\\.NET\\EXE201\\PeekmedWebApi\\PeekmedWebApi\\Controllers\\NotificationsController.cs",
+              "RelativeToolTip": "PeekmedWebApi\\Controllers\\NotificationsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T07:37:32.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "QueuesController.cs",
+              "DocumentMoniker": "C:\\CODE\\BYORDEROFLIFE\\.NET\\EXE201\\PeekmedWebApi\\PeekmedWebApi\\Controllers\\QueuesController.cs",
+              "RelativeDocumentMoniker": "PeekmedWebApi\\Controllers\\QueuesController.cs",
+              "ToolTip": "C:\\CODE\\BYORDEROFLIFE\\.NET\\EXE201\\PeekmedWebApi\\PeekmedWebApi\\Controllers\\QueuesController.cs",
+              "RelativeToolTip": "PeekmedWebApi\\Controllers\\QueuesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T07:37:16.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppointmentsController.cs",
+              "DocumentMoniker": "C:\\CODE\\BYORDEROFLIFE\\.NET\\EXE201\\PeekmedWebApi\\PeekmedWebApi\\Controllers\\AppointmentsController.cs",
+              "RelativeDocumentMoniker": "PeekmedWebApi\\Controllers\\AppointmentsController.cs",
+              "ToolTip": "C:\\CODE\\BYORDEROFLIFE\\.NET\\EXE201\\PeekmedWebApi\\PeekmedWebApi\\Controllers\\AppointmentsController.cs",
+              "RelativeToolTip": "PeekmedWebApi\\Controllers\\AppointmentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T07:36:36.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DoctorsController.cs",
+              "DocumentMoniker": "C:\\CODE\\BYORDEROFLIFE\\.NET\\EXE201\\PeekmedWebApi\\PeekmedWebApi\\Controllers\\DoctorsController.cs",
+              "RelativeDocumentMoniker": "PeekmedWebApi\\Controllers\\DoctorsController.cs",
+              "ToolTip": "C:\\CODE\\BYORDEROFLIFE\\.NET\\EXE201\\PeekmedWebApi\\PeekmedWebApi\\Controllers\\DoctorsController.cs",
+              "RelativeToolTip": "PeekmedWebApi\\Controllers\\DoctorsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T07:36:17.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DepartmentsController.cs",
+              "DocumentMoniker": "C:\\CODE\\BYORDEROFLIFE\\.NET\\EXE201\\PeekmedWebApi\\PeekmedWebApi\\Controllers\\DepartmentsController.cs",
+              "RelativeDocumentMoniker": "PeekmedWebApi\\Controllers\\DepartmentsController.cs",
+              "ToolTip": "C:\\CODE\\BYORDEROFLIFE\\.NET\\EXE201\\PeekmedWebApi\\PeekmedWebApi\\Controllers\\DepartmentsController.cs",
+              "RelativeToolTip": "PeekmedWebApi\\Controllers\\DepartmentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T07:35:33.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HospitalsController.cs",
+              "DocumentMoniker": "C:\\CODE\\BYORDEROFLIFE\\.NET\\EXE201\\PeekmedWebApi\\PeekmedWebApi\\Controllers\\HospitalsController.cs",
+              "RelativeDocumentMoniker": "PeekmedWebApi\\Controllers\\HospitalsController.cs",
+              "ToolTip": "C:\\CODE\\BYORDEROFLIFE\\.NET\\EXE201\\PeekmedWebApi\\PeekmedWebApi\\Controllers\\HospitalsController.cs",
+              "RelativeToolTip": "PeekmedWebApi\\Controllers\\HospitalsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T07:35:20.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\CODE\\BYORDEROFLIFE\\.NET\\EXE201\\PeekmedWebApi\\PeekmedWebApi\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "PeekmedWebApi\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\CODE\\BYORDEROFLIFE\\.NET\\EXE201\\PeekmedWebApi\\PeekmedWebApi\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "PeekmedWebApi\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T07:35:00.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\CODE\\BYORDEROFLIFE\\.NET\\EXE201\\PeekmedWebApi\\PeekmedWebApi\\Program.cs",
+              "RelativeDocumentMoniker": "PeekmedWebApi\\Program.cs",
+              "ToolTip": "C:\\CODE\\BYORDEROFLIFE\\.NET\\EXE201\\PeekmedWebApi\\PeekmedWebApi\\Program.cs",
+              "RelativeToolTip": "PeekmedWebApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T07:27:04.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\CODE\\BYORDEROFLIFE\\.NET\\EXE201\\PeekmedWebApi\\PeekmedWebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "PeekmedWebApi\\appsettings.json",
+              "ToolTip": "C:\\CODE\\BYORDEROFLIFE\\.NET\\EXE201\\PeekmedWebApi\\PeekmedWebApi\\appsettings.json",
+              "RelativeToolTip": "PeekmedWebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-08T07:26:31.262Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 525,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:19:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
